@@ -10,6 +10,23 @@
 </p>
 
 ---
+<td valign="top" width="62%">
+
+### цели
+
+- доучиться
+- go самой выучить
+- English
+- устроиться на стажировку
+
+</td>
+<td valign="middle" align="center" width="38%">
+
+### state of mind
+
+<img src="https://github.com/user-attachments/assets/1d7ed9ef-e9b5-406f-ab40-6e632c4b945f" width="220" alt="state of mind" />
+
+</td>
 <table>
 <tr>
 <td valign="top" width="55%">
