@@ -10,6 +10,9 @@
 </p>
 
 ---
+<table>
+<tr>
+<td valign="top" width="55%">
 
 ### цели
 
@@ -17,6 +20,17 @@
 - go самой выучить
 - English
 - устроиться на стажировку
+
+</td>
+<td valign="top" width="45%" align="center">
+
+### state of mind
+
+<img src="https://github.com/user-attachments/assets/1d7ed9ef-e9b5-406f-ab40-6e632c4b945f" width="180" alt="state of mind" />
+
+</td>
+</tr>
+</table>
 
 <!-- поменяй ник ниже на свой GitHub -->
 [![GitHub streak](https://streak-stats.demolab.com?user=sofi-liss&theme=dark&hide_border=true)](https://git.io/streak-stats)
@@ -45,5 +59,3 @@
 | решено | 19 | 11 | 0 | **30** |
 | цель | 50 | 40 | 10 | **100** |
 
-### state of mind
-<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/1d7ed9ef-e9b5-406f-ab40-6e632c4b945f" />
