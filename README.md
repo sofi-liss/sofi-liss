@@ -33,8 +33,9 @@
 </tr>
 </table>
 
-<!-- поменяй ник ниже на свой GitHub -->
-[![GitHub streak](https://streak-stats.demolab.com?user=sofi-liss&theme=dark&hide_border=true)](https://git.io/streak-stats)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sofi-liss&theme=dark&hide_border=true" alt="GitHub streak" />
+</p>
 
 ---
 
