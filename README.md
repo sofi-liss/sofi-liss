@@ -33,10 +33,6 @@
 </tr>
 </table>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sofi-liss&theme=dark&hide_border=true" alt="GitHub streak" />
-</p>
-
 ---
 
 ## LeetCode · трекер целей
