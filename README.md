@@ -26,7 +26,8 @@
 
 ### state of mind
 
-<img src="https://github.com/user-attachments/assets/1d7ed9ef-e9b5-406f-ab40-6e632c4b945f" width="180" alt="state of mind" />
+<img src="<img width="735" height="614" alt="image" src="https://github.com/user-attachments/assets/4ee63f30-4afc-4381-ace1-a14b15760617" />
+" width="180" alt="state of mind" />
 
 
 </td>
